@@ -87,6 +87,12 @@
             "con": {
                 "name": "对比度"
             },
+            "fleshtone": {
+                "name": "肤色"
+            },
+            "gain": {
+                "name": "增益"
+            },
             "gamma": {
                 "name": "灰度系数"
             },
@@ -102,8 +108,14 @@
             "hkeystone": {
                 "name": "水平梯形校正"
             },
+            "hue": {
+                "name": "色相"
+            },
             "keyst": {
                 "name": "梯形校正"
+            },
+            "lampcustom": {
+                "name": "自定义光源亮度"
             },
             "micvol": {
                 "name": "麦克风音量"
@@ -114,8 +126,14 @@
             "roffset": {
                 "name": "红色偏移"
             },
+            "saturation": {
+                "name": "饱和度"
+            },
             "sharp": {
                 "name": "清晰度"
+            },
+            "tint": {
+                "name": "色调"
             },
             "vkeystone": {
                 "name": "垂直梯形校正"
@@ -252,6 +270,17 @@
                     "ft": "桌上正投",
                     "rc": "吊装背投",
                     "re": "桌上背投"
+                }
+            },
+            "primcr": {
+                "name": "原色",
+                "state": {
+                    "blue": "蓝色",
+                    "cyan": "青色",
+                    "green": "绿色",
+                    "magenta": "品红色",
+                    "red": "红色",
+                    "yellow": "黄色"
                 }
             },
             "rr": {

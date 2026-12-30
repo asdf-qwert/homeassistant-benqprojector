@@ -87,6 +87,12 @@
             "con": {
                 "name": "Kontrast"
             },
+            "fleshtone": {
+                "name": "Pleťový tón"
+            },
+            "gain": {
+                "name": "Zesílení při kalibraci"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +108,14 @@
             "hkeystone": {
                 "name": "Vodorovná korekce lichoběžníku"
             },
+            "hue": {
+                "name": "Odstín při kalibraci"
+            },
             "keyst": {
                 "name": "Korekce lichoběžníku"
+            },
+            "lampcustom": {
+                "name": "Vlastní úroveň osvětlení"
             },
             "micvol": {
                 "name": "Hlasitost mikrofonu"
@@ -114,8 +126,14 @@
             "roffset": {
                 "name": "Posun červené"
             },
+            "saturation": {
+                "name": "Sytost při kalibraci"
+            },
             "sharp": {
                 "name": "Ostrost"
+            },
+            "tint": {
+                "name": "Odstín"
             },
             "vkeystone": {
                 "name": "Svislá korekce lichoběžníku"
@@ -252,6 +270,17 @@
                     "ft": "Stůl vpředu",
                     "rc": "Strop vzadu",
                     "re": "Stůl vzadu"
+                }
+            },
+            "primcr": {
+                "name": "Základní barva",
+                "state": {
+                    "blue": "Modrá",
+                    "cyan": "Azurová",
+                    "green": "Zelená",
+                    "magenta": "Purpurová",
+                    "red": "Červená",
+                    "yellow": "Žlutá"
                 }
             },
             "rr": {

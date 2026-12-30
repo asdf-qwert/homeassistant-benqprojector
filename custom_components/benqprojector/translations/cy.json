@@ -87,6 +87,12 @@
             "con": {
                 "name": "Cyferbyniad"
             },
+            "fleshtone": {
+                "name": "Tôn croen"
+            },
+            "gain": {
+                "name": "Ennill"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +108,14 @@
             "hkeystone": {
                 "name": "Cywiro trapesiwm llorweddol"
             },
+            "hue": {
+                "name": "Tôn lliw"
+            },
             "keyst": {
                 "name": "Cywiro trapesiwm"
+            },
+            "lampcustom": {
+                "name": "Lefel golau bersonol"
             },
             "micvol": {
                 "name": "Lefel sain y meicroffon"
@@ -114,8 +126,14 @@
             "roffset": {
                 "name": "Gwrthbwyso coch"
             },
+            "saturation": {
+                "name": "Dirlawnder"
+            },
             "sharp": {
                 "name": "Eglurder"
+            },
+            "tint": {
+                "name": "Arlliw"
             },
             "vkeystone": {
                 "name": "Cywiro trapesiwm fertigol"
@@ -252,6 +270,17 @@
                     "ft": "Bwrdd blaen",
                     "rc": "Nenfwd cefn",
                     "re": "Bwrdd cefn"
+                }
+            },
+            "primcr": {
+                "name": "Prif liw",
+                "state": {
+                    "blue": "Glas",
+                    "cyan": "Cyan",
+                    "green": "Gwyrdd",
+                    "magenta": "Magenta",
+                    "red": "Coch",
+                    "yellow": "Melyn"
                 }
             },
             "rr": {

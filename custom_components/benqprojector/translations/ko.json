@@ -87,6 +87,12 @@
             "con": {
                 "name": "명암"
             },
+            "fleshtone": {
+                "name": "피부색"
+            },
+            "gain": {
+                "name": "게인"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +108,14 @@
             "hkeystone": {
                 "name": "수평 키스톤"
             },
+            "hue": {
+                "name": "색상"
+            },
             "keyst": {
                 "name": "키스톤"
+            },
+            "lampcustom": {
+                "name": "사용자 지정 광량"
             },
             "micvol": {
                 "name": "마이크 볼륨"
@@ -114,8 +126,14 @@
             "roffset": {
                 "name": "빨강 오프셋"
             },
+            "saturation": {
+                "name": "채도"
+            },
             "sharp": {
                 "name": "선명도"
+            },
+            "tint": {
+                "name": "색조"
             },
             "vkeystone": {
                 "name": "수직 키스톤"
@@ -252,6 +270,17 @@
                     "ft": "테이블 앞",
                     "rc": "천장 뒤",
                     "re": "테이블 뒤"
+                }
+            },
+            "primcr": {
+                "name": "기본색",
+                "state": {
+                    "blue": "파란색",
+                    "cyan": "청록색",
+                    "green": "녹색",
+                    "magenta": "자홍색",
+                    "red": "빨간색",
+                    "yellow": "노란색"
                 }
             },
             "rr": {

@@ -87,6 +87,12 @@
             "con": {
                 "name": "Kontrasto"
             },
+            "fleshtone": {
+                "name": "Haŭtnuanco"
+            },
+            "gain": {
+                "name": "Amplifo"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +108,14 @@
             "hkeystone": {
                 "name": "Horizontala trapeza korekto"
             },
+            "hue": {
+                "name": "Kolortono"
+            },
             "keyst": {
                 "name": "Trapeza korekto"
+            },
+            "lampcustom": {
+                "name": "Propra lumnivelo"
             },
             "micvol": {
                 "name": "Mikrofona laŭteco"
@@ -114,8 +126,14 @@
             "roffset": {
                 "name": "Ruĝa deŝovo"
             },
+            "saturation": {
+                "name": "Satureco"
+            },
             "sharp": {
                 "name": "Akreco"
+            },
+            "tint": {
+                "name": "Nuanco"
             },
             "vkeystone": {
                 "name": "Vertikala trapeza korekto"
@@ -252,6 +270,17 @@
                     "ft": "Tablo antaŭe",
                     "rc": "Plafono malantaŭe",
                     "re": "Tablo malantaŭe"
+                }
+            },
+            "primcr": {
+                "name": "Ĉefa koloro",
+                "state": {
+                    "blue": "Blua",
+                    "cyan": "Cejana",
+                    "green": "Verda",
+                    "magenta": "Maĝenta",
+                    "red": "Ruĝa",
+                    "yellow": "Flava"
                 }
             },
             "rr": {

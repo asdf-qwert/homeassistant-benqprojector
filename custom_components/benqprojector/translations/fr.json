@@ -87,6 +87,12 @@
             "con": {
                 "name": "Contraste"
             },
+            "fleshtone": {
+                "name": "Ton chair"
+            },
+            "gain": {
+                "name": "Gain"
+            },
             "gamma": {
                 "name": "Gamma"
             },
@@ -102,8 +108,14 @@
             "hkeystone": {
                 "name": "Trapèze Horizontal"
             },
+            "hue": {
+                "name": "Nuance"
+            },
             "keyst": {
                 "name": "Trapèze"
+            },
+            "lampcustom": {
+                "name": "Niveau de lumière personnalisé"
             },
             "micvol": {
                 "name": "Volume Microphone"
@@ -114,8 +126,14 @@
             "roffset": {
                 "name": "Décalage Rouge"
             },
+            "saturation": {
+                "name": "Saturation"
+            },
             "sharp": {
                 "name": "Netteté"
+            },
+            "tint": {
+                "name": "Teinte"
             },
             "vkeystone": {
                 "name": "Trapèze Vertical"
@@ -252,6 +270,17 @@
                     "ft": "Avant Table",
                     "rc": "Arrière Plafond",
                     "re": "Arrière Table"
+                }
+            },
+            "primcr": {
+                "name": "Couleur primaire",
+                "state": {
+                    "blue": "Bleu",
+                    "cyan": "Cyan",
+                    "green": "Vert",
+                    "magenta": "Magenta",
+                    "red": "Rouge",
+                    "yellow": "Jaune"
                 }
             },
             "rr": {
